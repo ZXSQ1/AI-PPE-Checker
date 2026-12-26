@@ -1,0 +1,44 @@
+{
+  "id": "20261226_171144_camera-20261226_171141-9786d2_13d4ca",
+  "timestamp": "2026-12-26T17:11:44+02:00",
+  "image_filename": "camera-20261226_171141-9786d2.jpg",
+  "faces_detected": 1,
+  "hands_detected": 1,
+  "face_results": [
+    0
+  ],
+  "hand_results": [
+    1
+  ],
+  "faces": [
+    {
+      "index": 0,
+      "wearing": false,
+      "label": "not_wearing",
+      "image_filename": "20261226_171144_camera-20261226_171141-9786d2_13d4ca_face_0.jpeg",
+      "image_rel_path": "crops/20261226_171144_camera-20261226_171141-9786d2_13d4ca_face_0.jpeg",
+      "github_remote_image": "ppe-results/crops/20261226_171144_camera-20261226_171141-9786d2_13d4ca_face_0.jpeg",
+      "github_image_url": "https://github.com/ZXSQ1/AI-PPE-Checker/blob/main/ppe-results/crops/20261226_171144_camera-20261226_171141-9786d2_13d4ca_face_0.jpeg"
+    }
+  ],
+  "hands": [
+    {
+      "index": 0,
+      "wearing": true,
+      "label": "wearing",
+      "image_filename": "20261226_171144_camera-20261226_171141-9786d2_13d4ca_hand_0.jpeg",
+      "image_rel_path": "crops/20261226_171144_camera-20261226_171141-9786d2_13d4ca_hand_0.jpeg",
+      "github_remote_image": "ppe-results/crops/20261226_171144_camera-20261226_171141-9786d2_13d4ca_hand_0.jpeg",
+      "github_image_url": "https://github.com/ZXSQ1/AI-PPE-Checker/blob/main/ppe-results/crops/20261226_171144_camera-20261226_171141-9786d2_13d4ca_hand_0.jpeg"
+    }
+  ],
+  "goggles_wearing": false,
+  "gloves_wearing": true,
+  "valid_capture": false,
+  "compliant": false,
+  "status": "RETAKE_REQUIRED",
+  "inference_ms": 9065.48,
+  "github_remote_image": "ppe-results/images/camera-20261226_171141-9786d2.jpg",
+  "github_remote_result": "ppe-results/results/20261226_171144_camera-20261226_171141-9786d2_13d4ca.json",
+  "github_image_url": "https://github.com/ZXSQ1/AI-PPE-Checker/blob/main/ppe-results/images/camera-20261226_171141-9786d2.jpg"
+}
