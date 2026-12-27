@@ -1,0 +1,54 @@
+{
+  "id": "20261227_141923_camera-20261227_141919-f1ab83_862d16",
+  "timestamp": "2026-12-27T14:19:23+02:00",
+  "image_filename": "camera-20261227_141919-f1ab83.jpg",
+  "faces_detected": 1,
+  "hands_detected": 2,
+  "face_results": [
+    0
+  ],
+  "hand_results": [
+    0,
+    0
+  ],
+  "faces": [
+    {
+      "index": 0,
+      "wearing": false,
+      "label": "not_wearing",
+      "image_filename": "20261227_141923_camera-20261227_141919-f1ab83_862d16_face_0.jpeg",
+      "image_rel_path": "crops/20261227_141923_camera-20261227_141919-f1ab83_862d16_face_0.jpeg",
+      "github_remote_image": "ppe-results/crops/20261227_141923_camera-20261227_141919-f1ab83_862d16_face_0.jpeg",
+      "github_image_url": "https://github.com/ZXSQ1/AI-PPE-Checker/blob/main/ppe-results/crops/20261227_141923_camera-20261227_141919-f1ab83_862d16_face_0.jpeg"
+    }
+  ],
+  "hands": [
+    {
+      "index": 0,
+      "wearing": false,
+      "label": "not_wearing",
+      "image_filename": "20261227_141923_camera-20261227_141919-f1ab83_862d16_hand_0.jpeg",
+      "image_rel_path": "crops/20261227_141923_camera-20261227_141919-f1ab83_862d16_hand_0.jpeg",
+      "github_remote_image": "ppe-results/crops/20261227_141923_camera-20261227_141919-f1ab83_862d16_hand_0.jpeg",
+      "github_image_url": "https://github.com/ZXSQ1/AI-PPE-Checker/blob/main/ppe-results/crops/20261227_141923_camera-20261227_141919-f1ab83_862d16_hand_0.jpeg"
+    },
+    {
+      "index": 1,
+      "wearing": false,
+      "label": "not_wearing",
+      "image_filename": "20261227_141923_camera-20261227_141919-f1ab83_862d16_hand_1.jpeg",
+      "image_rel_path": "crops/20261227_141923_camera-20261227_141919-f1ab83_862d16_hand_1.jpeg",
+      "github_remote_image": "ppe-results/crops/20261227_141923_camera-20261227_141919-f1ab83_862d16_hand_1.jpeg",
+      "github_image_url": "https://github.com/ZXSQ1/AI-PPE-Checker/blob/main/ppe-results/crops/20261227_141923_camera-20261227_141919-f1ab83_862d16_hand_1.jpeg"
+    }
+  ],
+  "goggles_wearing": false,
+  "gloves_wearing": false,
+  "valid_capture": true,
+  "compliant": false,
+  "status": "NON_COMPLIANT",
+  "inference_ms": 10017.15,
+  "github_remote_image": "ppe-results/images/camera-20261227_141919-f1ab83.jpg",
+  "github_remote_result": "ppe-results/results/20261227_141923_camera-20261227_141919-f1ab83_862d16.json",
+  "github_image_url": "https://github.com/ZXSQ1/AI-PPE-Checker/blob/main/ppe-results/images/camera-20261227_141919-f1ab83.jpg"
+}
