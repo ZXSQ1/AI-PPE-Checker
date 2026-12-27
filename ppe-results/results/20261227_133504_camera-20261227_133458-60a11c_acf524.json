@@ -1,0 +1,20 @@
+{
+  "id": "20261227_133504_camera-20261227_133458-60a11c_acf524",
+  "timestamp": "2026-12-27T13:35:04+02:00",
+  "image_filename": "camera-20261227_133458-60a11c.jpg",
+  "faces_detected": 0,
+  "hands_detected": 0,
+  "face_results": [],
+  "hand_results": [],
+  "faces": [],
+  "hands": [],
+  "goggles_wearing": null,
+  "gloves_wearing": null,
+  "valid_capture": false,
+  "compliant": false,
+  "status": "RETAKE_REQUIRED",
+  "inference_ms": 6333.03,
+  "github_remote_image": "ppe-results/images/camera-20261227_133458-60a11c.jpg",
+  "github_remote_result": "ppe-results/results/20261227_133504_camera-20261227_133458-60a11c_acf524.json",
+  "github_image_url": "https://github.com/ZXSQ1/AI-PPE-Checker/blob/main/ppe-results/images/camera-20261227_133458-60a11c.jpg"
+}
